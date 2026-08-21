@@ -1,6 +1,6 @@
 # Mintellect
 
-Full-stack personal finance management app with a Spring Boot backend, React/Tailwind frontend, and MySQL persistence.
+Mintellect is a full-stack personal finance management application designed to help users track and understand their financial activities. It features an interactive dashboard for managing income, expenses, transactions, and spending categories, along with financial summaries and visual insights. The application uses React and Tailwind CSS for the frontend, Spring Boot for the backend, and MySQL for secure and structured data storage.
 
 ## Structure
 
